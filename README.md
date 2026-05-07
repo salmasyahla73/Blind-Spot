@@ -116,5 +116,5 @@ void mqttCallback(char* topic, byte* payload, unsigned int length) {
   Serial.print("Received message: ");
   Serial.println(message);
 
-  // Kamu bisa menambahkan kode untuk menangani pesan yang diterima, misalnya mengubah status LED/buzzer
+  //  bisa menambahkan kode untuk menangani pesan yang diterima, misalnya mengubah status LED/buzzer
 }
